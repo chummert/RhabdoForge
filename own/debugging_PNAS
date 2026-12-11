@@ -1,0 +1,24 @@
+
+tested Flos dynamics_POC at 25mm
+- no difference in outputs to larger distance
+
+Light conditions: black vs white background / ambient light /sun
+
++ test if distance makes difference for black background at all
+  - yes, but the stimulus (response) never completely disappers (only happens in white cup)
+  - distance only matters for dot, not pin. The smallest distance gives strongest response to dot
+  - the strongest dot response matches the the pin response
+  - means pin gives higher response than pin for certain distances
+  - receptor movement has opposite effect for dot and pin for 87mm: mov. included gives higher response for pin and smaller response for dot
+
+test if distance makes difference for in white cup
+  - yes, for distance /cup radius smaller than 85?mm no visible response
+  - at 85mm dot stim elicits a response and at 90mm pin gives a response
+  - pin and dot response are not distinguishable
+
+test if distance makes difference for in white background with sun (truly inverted setup)
+  - response is inverted at distance 83/87mm??
+
+
+test if position of pin, dot makes a difference
+

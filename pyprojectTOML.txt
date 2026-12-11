@@ -1,0 +1,30 @@
+[project]
+name = "RhabdoForge"
+version = "0.9.5"
+description = "A modular, hardware-agnostic GPU rendering engine for closed-loop insect vision, sub-ommatidial active sensing, and neuromorphic modelling."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "glfw>=2.9.0",
+    "matplotlib>=3.10.3",
+    "moderngl>=5.12.0",
+    "numpy==2.2",
+    "pillow>=11.3.0",
+    "pyopengl>=3.1.9",
+    "scipy>=1.16.0",
+    "trimesh[easy]",
+    "pyvista",
+    "pyglm",
+    "pytinybvh @ git+https://github.com/FlorentLM/pytinybvh.git",
+    "dearpygui>=2.3.1",
+    "opencv-python>=4.13.0.92,<5",
+    "joblib>=1.5.3",
+    "polars>=1.44.2",
+    "tabulate>=0.10.0",
+]
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["rhabdoforge*"]

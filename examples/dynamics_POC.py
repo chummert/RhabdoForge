@@ -53,11 +53,11 @@ from visualisation.plot_settings import (
 SEP_TEST_DEG    = 4.0                   # deg, centre-to-centre of the 2-bar stimulus
 BAR_SEPARATIONS = [0.0, SEP_TEST_DEG]   # 0 = single-bar control
 BAR_WIDTH_DEG   = 1.0                   # deg
-DISTANCE        = 2.0                   # m (bar plane at z = -DISTANCE)
-BAR_LENGTH      = 10.0                  # m
+DISTANCE        = 2.0               #def: 2.0  m (bar plane at z = -DISTANCE)
+BAR_LENGTH      = 10.0               #def : 10.0 m
 
 SWEEP_SPEED_DEG = 40.0              # deg/s (angular sweep speed at the centre of the field)
-SWEEP_AMPLITUDE = 1.0               # m (travel is +/- this)
+SWEEP_AMPLITUDE = 1.0               #def:  1.0  m (travel is +/- this)
 
 # Forced steady_state_drive per pupil adaptation state
 PUPIL_STATES = {'dark-adapted': 0.0, 'halfway': 0.5, 'light-adapted': 1.0}
